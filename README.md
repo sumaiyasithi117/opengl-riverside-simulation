@@ -125,6 +125,7 @@ All documented functional test cases passed during project testing.
 - Add weather and seasonal effects such as rain, fog, and snowfall.
 
 ---
+<img width="1247" height="905" alt="image" src="https://github.com/user-attachments/assets/212f68fe-29d9-4ff2-9057-5a5e7bc59e41" />
 
 ---
 
